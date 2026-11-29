@@ -6,6 +6,8 @@
 
 # Decky DLSS Enabler
 
+[English](README.md) | [繁體中文 (台灣)](README.zh-TW.md)
+
 Decky plugin for per-game DLSS Enabler management on Steam Deck.
 
 
